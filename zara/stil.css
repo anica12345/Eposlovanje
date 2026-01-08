@@ -1,0 +1,60 @@
+body {
+    font-family: 'Helvetica', Arial, sans-serif;
+    color: #000;
+}
+
+.navbar-brand { letter-spacing: 6px; font-weight: 900; }
+.nav-link { font-size: 0.7rem; letter-spacing: 2px; font-weight: bold; }
+
+.hero-header {
+    height: 40vh;
+    background-color: #f4f4f4;
+    letter-spacing: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.card-img-top {
+    height: 420px;
+    object-fit: cover;
+    transition: transform 0.4s ease, filter 0.3s ease;
+    cursor: zoom-in;
+}
+
+.card-img-top:hover { 
+    transform: scale(1.02);
+    filter: brightness(0.9); 
+}
+
+.btn-dark {
+    letter-spacing: 2px;
+    font-size: 0.65rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.very-small {
+    font-size: 0.6rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.form-select-sm {
+    font-size: 0.7rem;
+    border: none;
+    background-color: #f8f9fa;
+}
+
+.offcanvas { width: 400px !important; }
+
+@media (max-width: 768px) {
+    .hero-header { height: 30vh; letter-spacing: 5px; }
+    .hero-header h1 { font-size: 2.2rem; }
+    .card-img-top { height: 320px; }
+    .offcanvas { width: 100% !important; }
+    .navbar-brand { font-size: 1.2rem; letter-spacing: 2px; }
+}
+
+#imgFullSize {
+    max-height: 85vh;
+    object-fit: contain;
+}
